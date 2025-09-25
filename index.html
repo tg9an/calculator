@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+	</head>
+	<body>
+		<script>
+			let oper = prompt(
+				"Please enter a 2 number equation to solve with a space after each number and operator"
+			);
+			let items = oper.split(" ");
+			let a = +items[0];
+			let b = +items[2];
+
+			switch (items[1]) {
+				case "+":
+					alert((result = a + b));
+					break;
+				//return result;
+				case "-":
+					result = a - b;
+					alert(result);
+					break;
+				//return result;
+				case "*":
+					result = a * b;
+					alert(result);
+					break;
+				//return result;
+				case "/":
+					result = a / b;
+					alert(result);
+					break;
+				//return result;
+				default:
+					alert("Invalid Operator");
+					break;
+				//return "Invalid operator";
+			}
+		</script>
+	</body>
+</html>
